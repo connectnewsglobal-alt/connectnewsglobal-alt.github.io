@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://connectnewsglobal-alt.github.io/newsglobal.github.io/sitemap.xml
